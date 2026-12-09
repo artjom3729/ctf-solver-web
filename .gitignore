@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.log
+ctf-analysis.json
+candidate-*.bin
+.DS_Store
+/dist/
+/test-dist/
+/node_modules/
+
+# Private challenge artifacts and exported reports
+cyberspike.zip
+ctf-analysis.json
+*.key
+/private-samples/
+/certs/

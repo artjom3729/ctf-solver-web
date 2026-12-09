@@ -1,0 +1,25 @@
+# Optional, unpinned; resolve and test on target Kali installation before event.
+sympy
+gmpy2
+pycryptodome
+pwntools
+z3-solver
+numpy
+scapy
+unicorn
+capstone
+keystone-engine
+ROPGadget
+pyelftools
+pefile
+Pillow
+opencv-python-headless
+pytesseract
+cryptography
+requests
+beautifulsoup4
+lxml
+PyYAML
+dpkt
+python-magic
+oletools

@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "signature_algorithm": "ECDSA",
+  "curve": "secp256r1",
+  "hash": "SHA-256",
+  "n": "ffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551",
+  "public_key": {
+    "x": "0e4496255826838387e43d5b362325626dd8d5c307ffb7f12031591ba610798b",
+    "y": "cdcc5c57979635cf7319ebc721f4395a8e4224e897ee4425989cb8dd69559d53"
+  },
+  "signatures": [
+    {
+      "message": "Synthetic message one",
+      "r": "48213a6905b0fdac6f8b80108f4d5a03222feb94b12ee839e7c120e4a70864a1",
+      "s": "29362e790ce16c42b6e7989a70614126f3767d059b633052120c52a8c453d9cd"
+    },
+    {
+      "message": "Synthetic message two",
+      "r": "48213a6905b0fdac6f8b80108f4d5a03222feb94b12ee839e7c120e4a70864a1",
+      "s": "7cc9f3afced238610612c46a1ddbef8d003ebd26ce2d8d9899f3329c9dfae0ef"
+    }
+  ],
+  "sealed_report": {
+    "algorithm": "AES-256-GCM",
+    "key_derivation": "SHA-256(d as exactly 32 unsigned big-endian bytes)",
+    "iv": "000102030405060708090a0b",
+    "ciphertext": "2cae1fe6950273e5ff44064cd17ab96e083ff1",
+    "tag": "7147c7761adb0142651f0b93852524e8",
+    "associated_data": "746573742066697874757265"
+  }
+}
